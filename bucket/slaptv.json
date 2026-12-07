@@ -1,0 +1,31 @@
+{
+  "version": "0.0.2",
+  "description": "Personal stream TV & media player with Web Remote, Cast, and RTSP support",
+  "homepage": "https://slaptv.com",
+  "license": "Proprietary",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/esiddiqui/homebrew-tap/releases/download/v0.0.2/slaptv_0.0.2_windows_amd64.zip",
+      "hash": "9d8de1ba8470d0f7d059aeadd0fa02bb6abe6c9fd05c287e425d9f4ee24923a9"
+    }
+  },
+  "bin": "slaptv.exe",
+  "suggest": {
+    "mpv": "extras/mpv",
+    "ffmpeg": "main/ffmpeg"
+  },
+  "notes": [
+    "Run 'slaptv doctor' to verify mpv.exe and local setup.",
+    "You can also place mpv.exe directly next to slaptv.exe for portable playback."
+  ],
+  "checkver": {
+    "github": "https://github.com/esiddiqui/homebrew-tap"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/esiddiqui/homebrew-tap/releases/download/v$version/slaptv_$version_windows_amd64.zip"
+      }
+    }
+  }
+}
